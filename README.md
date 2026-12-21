@@ -9,7 +9,20 @@ Plan visits by area, offer clients a few times that work and see your day at a g
 3. Choose **Start fresh** for an empty planner or **Start walkthrough** to practice with fictional visits. Ending practice discards sample changes.
 4. Choose your working hours. Add a client or import a CSV. To find addresses and estimate mileage, choose an offline map for your area.
 
-Use 64-bit Windows with .NET Framework 4.8 and Microsoft Edge WebView2 Runtime. Keep all the extracted files together. See **Start-Here.txt** for setup, shortcuts, backup and recovery.
+Keep all the extracted files together. See **Start-Here.txt** for setup, shortcuts, backup and recovery.
+
+## Windows requirements
+
+Daymark runs on 64-bit Windows. If it opens normally, you can skip these downloads. If a component is missing, use the matching Microsoft link below.
+
+- [.NET Framework 4.8 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48) — Choose **Download .NET Framework 4.8 Runtime**. If you already have 4.8.1, you're all set. Installation requires administrator access.
+- [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download) — Choose **Evergreen Bootstrapper**. It can install for your Windows account if your organization allows it.
+
+### Using a company laptop
+
+Daymark and its updaters run with your usual Windows permissions. Daymark verifies the signature on each update ZIP. The Windows programs themselves are unsigned, so Windows may show a warning or your organization may block them.
+
+Ask IT to approve Daymark before entering client information. If you see a security warning, share it with IT. For in-app updates, you need permission to replace program files and run the updater. IT can manage updates for you if the program folder is read-only.
 
 ## Plan your month
 
