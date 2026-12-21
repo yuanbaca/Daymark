@@ -1,0 +1,37 @@
+DAYMARK   |   Offline map data
+
+© OpenStreetMap contributors
+https://www.openstreetmap.org/copyright
+
+No street map is distributed in this package. You choose the area to
+download or import. Daymark builds its local map from a public extract.
+The map database is derived from OpenStreetMap and is available under
+the Open Database License (ODbL) 1.0, without warranty.
+https://opendatacommons.org/licenses/odbl/1-0/
+
+US state extracts are processed by Geofabrik GmbH.
+https://download.geofabrik.de/north-america/us.html
+
+The region picker uses padded bounding rectangles derived from 2025
+US Census Bureau cartographic boundary files, counties at 1:500,000.
+https://www.census.gov/geographies/mapping-files/2025/geo/carto-boundary-file.html
+
+The picker covers the 50 states and Washington, DC. A county selection
+covers an approximate rectangle. Larger statewide indexes
+may exceed the app's limits. Settings shows when the local index was built.
+
+The local database includes selected roads, place labels, parks, water
+features and address points. Missing streets, addresses, turns and features
+near the edge can affect results. Confirm pins and check actual routes.
+
+Daymark saves public maps separately from the private planner. It does
+not write client details into the map or send them to the map provider.
+
+Optional street ranges use US Census Bureau 2025 TIGER/Line Address Range
+Feature county shapefiles (ADDRFEAT). These are independent public files.
+https://www2.census.gov/geo/tiger/TIGER2025/ADDRFEAT/
+
+Daymark uses the road name, ZIP, left or right number range and parity to
+estimate a point along a street. A range does not verify a house, unit,
+driveway or entrance. Users must check each estimated pin. The optional
+files stay separate from the street database and the private planner.

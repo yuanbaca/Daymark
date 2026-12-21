@@ -1,0 +1,8 @@
+.preference-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.preference-fields[hidden]{display:none}
+.preference-preview{display:grid;gap:5px;line-height:1.4}
+.preference-preview small{font-weight:600;color:var(--muted)}
+.preference-preview b{font-size:16px}
+.preference-preview p{margin:0;font-size:13px}
+.modalfoot .preference-reset{margin-right:auto}
+@media(max-width:540px){.preference-fields{grid-template-columns:1fr}.modalfoot:has(.preference-reset){flex-wrap:wrap}}

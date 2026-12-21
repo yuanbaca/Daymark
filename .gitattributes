@@ -1,0 +1,2 @@
+# Preserve source bytes and embedded resources on Windows checkouts.
+* -text

@@ -1,0 +1,50 @@
+.proposal-trigger{display:flex;align-items:center;gap:4px}
+.proposal-trigger .link{padding:5px 3px;min-height:32px}
+.proposal-trigger .calendar-btn{flex:1}
+dialog.proposal-dialog{width:min(554px,94vw);--off:#e7e9ec;--off-text:#646a70}
+:root[data-dark=true] dialog.proposal-dialog{--off:#30363a;--off-text:#a4abb2}
+.proposal-dialog .modalhead,.proposal-dialog .modalfoot{padding:11px 21px}
+.proposal-dialog .modalbody{padding:13px 21px 14px}
+.proposal-dialog .modalfoot [data-act=proposalClear]{margin-right:auto}
+.proposal-dialog #err:empty{display:none}
+#proposalCalendar{display:grid;gap:10px;min-width:0;grid-template-columns:minmax(0,1fr)}
+.proposal-nav{display:flex;align-items:center;gap:6px}
+.proposal-nav h3{min-width:145px;text-align:center;font-variant-numeric:tabular-nums}
+.proposal-nav .link{margin-left:auto}
+.proposal-days{display:grid;gap:5px;grid-template-columns:repeat(7,minmax(0,1fr))}
+.proposal-days>span{color:var(--muted);text-align:center;font-size:12px;line-height:1.5;font-weight:600}
+.proposal-day{position:relative;flex-direction:column;gap:1px;height:clamp(44px,6.6vh,61px);border:1px solid var(--line);background:var(--panel);font-variant-numeric:tabular-nums;line-height:1.1}
+.proposal-day b{font-size:15px}
+.proposal-day span{max-width:100%;font-size:11px;font-weight:600;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.proposal-day.booked{padding-bottom:3px;background:color-mix(in srgb,var(--area) 15%,var(--panel));border-color:color-mix(in srgb,var(--area) 32%,var(--panel))}
+.proposal-day.booked span{color:color-mix(in srgb,var(--area) 52%,var(--ink))}
+.proposal-day.mixed{background:var(--hover);border-color:var(--line)}
+.proposal-day.mixed span{color:var(--ink)}
+.proposal-day em{display:flex;position:absolute;left:5px;bottom:3px;right:5px;gap:1px;height:4px;border-radius:3px;overflow:hidden}
+.proposal-day em i{flex:1;background:var(--area)}
+.proposal-day[aria-disabled=true]{color:var(--off-text);background:var(--off);border-color:var(--off);cursor:not-allowed}
+.proposal-day[aria-disabled=true] span{color:inherit;font-weight:500}
+.proposal-day[aria-disabled=false]:hover{border-color:var(--brand);box-shadow:inset 0 0 0 1px var(--brand)}
+.proposal-day[aria-current=date] b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:2px}
+.proposal-day[aria-pressed=true]{border-color:var(--brand);box-shadow:inset 0 0 0 1px var(--brand)}
+.proposal-day .ico{position:absolute;top:3px;right:3px;width:13px;height:13px;color:var(--brand);stroke-width:3px}
+.proposal-day:focus-visible{outline:2px solid var(--brand);outline-offset:1px;z-index:1}
+.proposal-key{display:flex;align-items:center;flex-wrap:wrap;gap:5px 15px;color:var(--muted);font-size:12px}
+.proposal-key span{display:flex;align-items:center;gap:5px}
+.proposal-key i{width:10px;height:10px;border-radius:3px;background:var(--area)}
+.proposal-key span:first-child i{border:1px solid color-mix(in srgb,var(--off-text) 30%,var(--off))}
+.proposal-detail{padding:9px 10px;border-radius:7px;background:var(--bg);font-size:12.5px}
+@media(max-height:700px){
+  .proposal-dialog .modalhead,.proposal-dialog .modalfoot,.proposal-dialog .modalbody{padding:6px 16px}
+  #proposalCalendar{gap:6px}
+  .proposal-days{gap:4px}
+  .proposal-day{height:clamp(36px,6.75vh,44px);gap:0}
+  .proposal-day b{font-size:14px}
+  .proposal-day span{font-size:10px}
+  .proposal-day em{bottom:1px;height:3px}
+  .proposal-detail{padding:5px 9px}
+}
+@media(forced-colors:active){
+  .proposal-day[aria-disabled=true]{color:GrayText;border-style:dashed}
+  .proposal-day[aria-pressed=true]{border:2px solid Highlight}
+}

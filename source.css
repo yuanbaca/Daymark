@@ -1,0 +1,12 @@
+.source-name{overflow-wrap:anywhere;white-space:pre-line}
+.source-table{max-height:min(41vh,385px)}
+.source-table table{table-layout:fixed}
+.source-table td{vertical-align:top;line-height:1.45}
+.source-table th:first-child{width:32%}
+.source-table th:last-child{width:161px}
+.source-table td small{display:block;font-size:12px}
+.source-table td select{font-size:13px;padding:7px 6px}
+.source-table td div+div{margin-top:6px}
+.source-table del{color:var(--muted)}
+.source-table b{overflow-wrap:anywhere}
+.source-table td div{white-space:pre-wrap;overflow-wrap:anywhere}

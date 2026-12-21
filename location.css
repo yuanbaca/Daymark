@@ -1,0 +1,26 @@
+.pair-editor{display:grid;gap:9px;padding:13px;min-width:0;background:var(--hover);border-radius:9px}
+.pair-editor .field,.pair-editor .pair-input,.pair-preview,.pair-editor .pair-info{min-width:0;width:100%}
+.pair-info,.pin-finding,.coverage-tip p,.apply-spelling{overflow-wrap:anywhere;line-height:1.5}
+.pair-info,.pin-finding{font-size:13px}
+.pair-preview:empty,.pair-info:empty{display:none}
+.pair-preview .dm-map.dm-small,#searchMap .dm-map.dm-small{height:clamp(175px,25vh,235px);border-radius:8px}
+.apply-spelling{display:flex;align-items:start;gap:9px;font-size:14px;padding:11px;background:var(--soft)}
+.apply-spelling input{margin:3px 0 0;accent-color:var(--brand);width:17px;height:17px;flex:none}
+.pair-actions{justify-content:flex-end}
+.pair-editor .note{color:var(--ink);border-left:3px solid #bc8030;padding-left:7px}
+.coverage-tip{background:var(--hover);border:1px solid var(--line);padding:12px 14px;border-radius:10px;font-size:14px}
+.coverage-tip p{margin-top:5px}
+.client-place [data-part=status] .pick,#checkOutput .pick,#mileMatches .pick{display:block;width:100%;background:var(--paper);border:1px solid var(--line);border-radius:8px;margin-top:7px;color:var(--brand);text-align:left;white-space:normal;overflow-wrap:anywhere}
+.client-place [data-part=status] .pick:hover,#checkOutput .pick:hover,#mileMatches .pick:hover{background:var(--soft)}
+.pin-finding{padding:9px 10px;background:var(--soft)}
+.client-pin .pinStatus,#pinLocator .pinStatus{max-width:56%}
+.client-pin .between,.pair-actions,#pinLocator .between{flex-wrap:wrap;gap:8px}
+#mileCoords{justify-self:start}
+.client-place .pair-editor small{white-space:normal}
+
+.client-editor .client-pin .dm-map.dm-large{height:clamp(185px,calc(100vh - 470px),337px)}
+.client-editor .client-pin{scroll-margin-bottom:8px}
+#searchMap{border-radius:10px;overflow:hidden}
+#searchMap .dm-map.dm-small{height:clamp(165px,26vh,234px)}
+@media(max-height:610px){.client-editor .client-pin>p{padding:6px 9px}.apply-spelling{padding:7px}}
+

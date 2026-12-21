@@ -1,0 +1,11 @@
+.rec-plan{border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:color-mix(in srgb,var(--brand) 7%, transparent)}
+.rec-plan b{color:var(--ink);display:block;font-size:14px;line-height:1.4}
+.rec-plan small{display:block;margin-top:3px}
+.rec-list{max-height:min(315px,37vh)}
+.rec-list th:not(:first-child),.rec-list td:not(:first-child){width:1%;white-space:nowrap;text-align:right;vertical-align:top}
+.rec-list summary{color:var(--brand);font-weight:600;cursor:pointer}
+.rec-list summary:hover{text-decoration:underline}
+.rec-list ul{list-style:none;padding:0;margin:4px 0 0 16px}
+.rec-list li{padding:5px 0;overflow-wrap:anywhere;color:var(--muted)}
+.rec-list li b{color:var(--ink)}
+.rec-list li+li{border-top:1px solid var(--line)}

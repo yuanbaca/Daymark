@@ -1,0 +1,92 @@
+.agenda-miles{border-bottom:1px solid var(--cardLine);padding:8px 15px;gap:4px}
+.agenda-miles .link{font-weight:650;font-size:13px;gap:6px;white-space:nowrap}
+.agenda-miles small{font-size:12px;font-variant-numeric:tabular-nums}
+.cal-mileage{border-radius:11px}
+.mile-page{font-variant-numeric:tabular-nums;gap:14px}
+.mile-page .mile-nav{gap:4px}
+.mile-nav b{font-size:16px;min-width:145px;text-align:center}
+.mile-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.mile-location{display:flex;flex-direction:column;gap:4px;min-width:0}
+.mile-location small,.mile-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mile-location .link{font-size:12.5px;padding:1px 3px;flex-shrink:0}
+.mile-summary{background:var(--soft);border:1px solid var(--active);border-radius:13px;padding:13px 17px}
+.mile-summary .between>span{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:630}
+.mile-summary strong{font-size:23px;line-height:1.2;font-weight:700;color:var(--brand);letter-spacing:-.03em}
+.mile-summary p{margin:5px 0 0;color:var(--muted);font-size:13px}
+.mile-itinerary{border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.mile-itinerary .eyebrow,.mile-record.eyebrow{background:var(--hover);padding:9px 14px;font-size:11px;letter-spacing:.075em;color:var(--muted)}
+#mileStops{list-style:none;padding:0;margin:0}
+.mile-stop{display:grid;align-items:center;grid-template-columns:26px 78px 1fr auto;gap:10px;padding:10px 14px;border-top:1px solid var(--cardLine);font-size:14px;font-weight:600}
+.mile-stop small{font-weight:450;display:block}
+.mile-num{width:26px;height:26px;display:grid;place-items:center;font-size:12px;border-radius:50%;background:var(--soft);color:var(--brand);font-weight:700}
+.mile-num svg{width:15px;height:15px}
+.mile-clock{font-size:13px;color:var(--muted);font-weight:500}
+.mile-distance{font-size:13px;text-align:right}
+.mile-issue{color:var(--red)}
+.mile-actual .field{max-width:180px}
+.mile-actual small{flex:1;margin:20px 0 0 5px}
+.mile-forget{margin-right:auto;color:var(--red)}
+.mile-totals{display:grid;grid-template-columns:repeat(3,1fr)}
+.mile-totals>div+div{border-left:1px solid var(--active);padding-left:20px}
+.mile-totals strong{display:block;margin-top:3px}
+.mile-saved{border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.mile-record{display:grid;text-align:right;grid-template-columns:1.6fr .6fr 1.1fr 1fr 1fr;padding:12px 14px;gap:6px;width:100%;font-size:14px}
+button.mile-record{border-top:1px solid var(--cardLine);border-radius:0}
+button.mile-record:hover{background:var(--soft)}
+.mile-record>:first-child{text-align:left;color:var(--brand)}
+@media(max-width:980px){
+  .cal-options{flex-wrap:wrap;gap:7px}
+  .cal-options .unit-meter{min-width:320px}
+  .cal-mileage{font-size:12px;padding:6px 9px}
+}
+@media(max-height:850px){
+  .mile-page{gap:11px}
+  .mile-stop{padding-block:7px}
+  .mile-summary{padding-block:10px}
+}
+.mile-report{padding:12px 14px;border:1px solid var(--active);border-radius:11px;background:var(--soft)}
+.mile-report .mile-actual{margin-top:8px;align-items:center}
+.mile-report .mile-actual small{margin-top:15px}
+#mileUsed,.mile-record>:last-child{color:var(--brand)}
+#mileClear[hidden]{display:none}
+#mileClear{white-space:nowrap;margin-top:16px}
+#mileActual{background:var(--field)}
+#sheetReview{font-weight:620;color:var(--brand)}
+.mile-preview{max-height:200px;overflow:auto}
+.mile-preview:empty{display:none}
+.mile-preview>div{display:grid;grid-template-columns:2fr 1fr 1fr;gap:8px;padding:8px 12px;border-bottom:1px solid var(--line);font-size:13px}
+.mile-preview>div b{text-align:right}
+.mile-choices select{max-width:100%}
+.mile-record.eyebrow>:last-child{font-weight:700}
+
+/* Monthly workbook review */
+dialog.trip-dialog{width:min(822px,95vw)}
+.trip-actions .row{gap:16px}
+.trip-actions button,.trip-body .link{font-size:13px;font-weight:620;color:var(--brand)}
+.trip-heading,.trip-heading button{display:flex;align-items:center;gap:12px}
+.trip-heading{padding:0 14px;background:var(--soft)}
+.trip-heading button{flex:1;justify-content:flex-start;padding:12px 0;font-size:14px}
+.trip-heading button strong{margin-left:auto;color:var(--brand)}
+.trip-heading button[aria-expanded=true] svg{transform:rotate(180deg)}
+.trip-day{border:1px solid var(--line);border-radius:11px;overflow:hidden}
+.trip-day+.trip-day{margin-top:8px}
+.trip-day.is-out .trip-heading{background:var(--hover);color:var(--muted)}
+.trip-body{padding:0 14px 12px}
+.trip-leg{padding:13px 0 11px}
+.trip-leg+.trip-leg{border-top:1px solid var(--line)}
+.trip-leg>.between{margin-bottom:9px;font-size:13px}
+.trip-fields,.trip-more{display:grid;grid-template-columns:1.55fr 1.55fr 1fr 1fr 1fr;gap:10px}
+.trip-fields input,.trip-more input{width:100%;min-width:0}
+.trip-fields input[readonly]{background:var(--soft);font-weight:620}
+.trip-more{grid-template-columns:1fr 1fr 1.5fr;margin-top:8px}
+.trip-extra{margin-top:12px}
+.trip-extra summary{cursor:pointer;color:var(--brand);font-size:13px}
+.trip-actions,.trip-body .between,.mile-page~.row,dialog:has(#mileExcel) .modalfoot{flex-wrap:wrap;gap:9px}
+#tripSummary{font-size:14px;font-weight:600;color:var(--brand)}
+#tripSummary p{font-weight:400}
+@media(max-width:780px){
+  .trip-fields{grid-template-columns:repeat(6,1fr)}
+  .trip-fields>.field{grid-column:span 2}
+  .trip-fields>.field:nth-child(-n+2){grid-column:span 3}
+}
+

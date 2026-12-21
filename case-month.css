@@ -1,0 +1,34 @@
+.case-month-head,.case-pending,.case-bookings,.case-bookings>div,.case-match,.month-file{display:flex;align-items:center;gap:10px}
+.case-month-head{justify-content:space-between;overflow-wrap:anywhere}
+.case-month-head h3{margin:0 0 4px}
+.case-month-head .field{flex:none;min-width:178px}
+.case-month-head input{max-width:210px}
+.month-file,#monthlyEntries{display:grid;gap:14px;min-width:0}
+.month-file textarea{resize:vertical;min-height:68px;line-height:1.4}
+.case-bookings{justify-content:space-between;align-items:flex-start;border:1px solid var(--line);padding:11px 14px;border-radius:10px;background:var(--soft);font-size:13px;line-height:1.45}
+.case-bookings>div{flex:none;gap:7px;color:var(--brand)}
+.case-bookings span{text-align:right;overflow-wrap:anywhere}
+.case-bookings svg{width:16px;height:16px}
+.case-pending{cursor:pointer}
+.case-period{font-size:13px;border-radius:10px;border:1px solid var(--line);padding:8px 12px;background:var(--soft);color:var(--brand);justify-self:end;align-self:end;white-space:nowrap}
+.case-match{display:grid;grid-template-columns:26px minmax(125px,1fr) 1.15fr 22px;gap:12px;padding:13px 15px;border-bottom:1px solid var(--line);cursor:pointer;font-size:13px}
+.case-match:last-child{border-bottom:0}
+.case-match>span{border-radius:5px;text-align:center;line-height:26px;background:var(--soft);color:var(--brand);font-weight:650}
+.case-match small{font-size:13px}
+.case-match b,.case-pending span,.case-dialog .hint,.case-count-row,#caseMonthlyPreview{overflow-wrap:anywhere}
+.case-map-fixed{min-width:0}
+.case-match:has(input:checked){background:color-mix(in srgb,var(--brand) 3%,var(--panel))}
+.case-match input{width:17px;height:17px;accent-color:var(--brand)}
+.case-map-fixed{max-height:none}
+.case-monthly .case-people{max-height:clamp(155px,34vh,350px)}
+.case-monthly .case-count-row{font-size:13px}
+.case-count-row .link{font-size:13px}
+#caseMonthlyPreview{display:grid;gap:12px;max-height:300px;overflow:auto}
+#caseMonthlyPreview section{font-size:13px;border:1px solid var(--line);border-radius:11px;overflow:hidden}
+#caseMonthlyPreview section strong{display:block;background:var(--soft);padding:7px 12px;color:var(--brand)}
+#caseMonthlyPreview section div{display:grid;grid-template-columns:1fr 1.5fr;gap:12px;padding:7px 12px;border-top:1px solid var(--line)}
+#caseMonthlyPreview section span{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-height:660px){.month-file,#monthlyEntries{gap:10px}.case-match{padding:7px 12px}.case-monthly .case-people{max-height:138px}.case-dialog .modalbody{gap:9px}}
+
+.case-batch{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;font-weight:600}
+.case-batch select{width:auto;max-width:75%;font-size:13px}

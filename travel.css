@@ -1,0 +1,21 @@
+/* Compact on the smallest supported Windows display. */
+.travel-panel{min-width:0;display:grid;gap:10px;background:color-mix(in srgb,var(--brand) 4%,var(--panel));border:1px solid color-mix(in srgb,var(--brand) 23%,var(--line));padding:12px 14px;border-radius:12px}
+.travel-panel [hidden],.travel-panel[hidden]{display:none}
+.travel-top,.travel-offer{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.travel-top h3{display:flex;align-items:center;gap:7px;font-size:15px;color:var(--brand);margin:0}
+.travel-top select{width:auto;min-width:0;max-width:100%;font:inherit;font-weight:600;font-size:13px;padding:6px 9px}
+.travel-leg{display:grid;grid-template-columns:minmax(115px,1fr) minmax(87px,105px) minmax(87px,105px) minmax(136px,auto);gap:12px;align-items:center}
+.travel-leg+.travel-leg{padding-top:8px;border-top:1px solid var(--line)}
+.travel-caption{display:grid;gap:1px;overflow-wrap:anywhere;font-size:13px}
+.travel-caption small,.travel-skip small{display:block;font-size:12px;color:var(--muted);font-weight:400}
+.travel-leg .field{gap:3px;font-size:12px}
+.travel-leg .field input{padding:6px 8px;height:34px;min-width:0;width:100%}
+.travel-skip{display:flex;align-items:center;gap:7px;line-height:1.35;font-size:13px;cursor:pointer;font-weight:600}
+.travel-skip input{width:17px;height:17px;accent-color:var(--tone);margin:0;cursor:pointer}
+.travel-hint{font-size:12.5px}
+.travel-offer{border-top:1px solid var(--line);padding-top:9px;color:var(--brand);font-size:13px;font-weight:600;font-variant-numeric:tabular-nums}
+.travel-offer:not(:has(#travelResult:not(:empty))){display:none}
+.travel-offer .btn{color:var(--brand);min-height:32px;padding:5px 11px;border-color:currentColor;font-size:13px}
+#travelResult{flex:1;min-width:min(230px,100%)}
+@media(max-width:700px){.travel-leg{grid-template-columns:1fr 1fr}.travel-caption,.travel-skip{grid-column:span 2}.travel-panel{padding:10px}.travel-caption,.travel-skip span{display:flex;flex-wrap:wrap;gap:7px}}
+@media(max-height:780px){.travel-panel{gap:7px;padding:9px 12px}dialog:has(#bookingTravel) .modalbody{gap:10px;padding-top:13px}}

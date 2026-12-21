@@ -1,0 +1,674 @@
+DAYMARK 0.17.0   |   Windows x64
+Plan visits by area and find a time that works.
+
+GET STARTED
+
+1. Extract the entire Windows ZIP into a new, writable folder on a local
+   drive outside cloud storage. Keep the enclosed files together and open
+   Daymark.exe. No previous installation or map is required.
+   Use 64-bit Windows with .NET Framework 4.8 and Edge WebView2 Runtime.
+   This build has no Windows publisher certificate.
+
+2. Choose Start fresh for a blank planner or Start walkthrough for a guided
+   practice session with fictional visits. Explore as long as you like.
+   End sample mode discards your practice changes. You can replay the guide
+   from Settings without replacing your planner.
+
+3. Choose a map if you want to look up addresses or estimate mileage.
+   Open Choose state & counties, pick a state, then select one county or
+   several. Click Download map. See OFFLINE MAP below for file sizes and
+   instructions for importing a map without an internet connection.
+
+4. Open Working hours & units. Set your days, hours, breaks, visit length
+   and time between appointments. Add other commitments as blocks.
+   These are the hours Daymark will use to suggest dates.
+
+5. Use Add your first client or Add a list. If you already keep a CSV,
+   choose Link a CSV to review future changes when you open Daymark.
+   You can enter clients, book visits and record miles without a map.
+
+6. In Visit planner use Plan for to select a month. Pick a week or
+   leave Whole month selected. Open an area and choose a suggested day
+   or set Proposed day yourself. Only a booking reserves a time.
+   See Calendar to check the day, week or month.
+
+In Settings, you can set a PIN, switch appearance or use calendar codes.
+This edition starts in its own workspace. It does not search for earlier
+planners, maps or saved files. Reopening this edition on the same Windows
+account reuses its workspace. Extracting extra copies does not reset it.
+
+DRIVE TIME AND BACK-TO-BACK VISITS
+
+Open Book a visit or Change appointment. Pick a date with another
+appointment. Travel & spacing shows the visits on either side of the
+start time. Use the drop-down to plan before, after or between visits.
+If the usual gap prevents a visit on your chosen day, choose Adjust gaps
+on that date. You can also type the exact date and start time.
+
+1. Enter Drive (min) for the trip from the previous appointment. Use
+   Extra (min) for parking, walking or a cushion. Leave both blank to use
+   the usual gap. For a visit between two appointments, you can also enter
+   the trip to the following appointment. Each row applies to one trip.
+2. The usual gap is a minimum. Driving and extra time count toward it.
+   If a visit ends at 2:15 PM, 28 minutes driving and 10 extra minutes
+   allow a 2:53 PM start. Choose Use 3:00 PM for a quarter-hour start,
+   or type 2:53 PM. Daymark checks that the whole visit fits.
+3. At the same location, check Skip 15 min gap on the relevant row.
+   The number matches your usual buffer in Working hours & units. With
+   no travel or extra minutes, one visit can begin when the other ends.
+   Check both rows if you need both gaps waived. Times cannot overlap.
+4. Review the start and end times, then confirm. The day schedule shows
+   travel minutes and exceptions on the receiving visit. Open either
+   appointment to change them. Clearing the minutes and unchecking the
+   exception restores normal spacing.
+
+Daymark keeps the last part of the gap before arrival free for travel.
+A block or a break cannot occupy those minutes. Plan travel within your
+working hours. Trip settings stay with that pair on that date. Check
+them again after changing the order, date or place. Canceling a visit
+removes its trip settings. Quick booking uses the usual gap for new
+pairs. Use the booking form to make exceptions.
+
+Times are manual. No map, connection or address is required to enter a
+drive time. Travel and extra minutes do not add appointment units, change
+mileage, or create events in calendar exports.
+
+CHOOSING OR CLEARING A PROPOSED DAY
+
+Open Proposed day in Visit planner. Blue means Area 1. The key shows the
+areas with visits that month. Several colors on one date mean visits in
+several areas. Point to a date to see the list and longest opening.
+Calendar privacy hides the area numbers and colors in this calendar.
+
+Gray dates are past, days off or have too little time for a visit. Daymark
+checks your hours, exceptions, blocked time, gaps and reserved travel.
+The minimum is the shortest visit still needed in that area for the
+month, or your default visit length if none are due. A longer visit may
+need a different date. Booking still checks the individual visit.
+
+Use the arrows to browse months. Select a date to propose it. Cancel
+leaves the planner unchanged. You can also use the arrow keys to move
+among days, Page Up or Page Down to change months and Enter to choose.
+
+Select Clear beside the date or Clear proposed day in the calendar.
+This removes only that area's choice for that month. The day schedule
+can stay open. Booking later leaves it clear until you propose a new day.
+All existing appointments and other areas' choices stay in place.
+
+HOW TO READ SUGGESTED DAYS
+
+Best fit is the first choice. Next best is the second. Backup days are
+other available choices in numbered order. The short reason under a day
+explains what helped it rank there. Choose Why this order? for more detail.
+While booking a visit, More dates shows the rest of the suggestions, including earlier openings
+when a later date is a stronger fit.
+
+Visit suggestions stay inside your selected month. Choose a week to try
+that Monday through Sunday first. If a month starts or ends midweek, only
+the days in that month appear. A full week sends suggestions to the next
+week with room. When no later week fits, select another week or month.
+
+A day you pick comes first if there is room. Daymark favors days near
+other visits in this area. A busy day in another area ranks lower. Use
+Clear day choice to compare days again. Appointments
+use the selected visit length and your travel buffer. Check actual drive
+times before confirming a visit. There is no live traffic information.
+Mark holidays or personal days off under Working hours & units. Daymark
+does not assume which holidays you observe.
+
+For repeat visits, each missing visit has its own plan pick. Compare the
+alternative days and times for that visit. A backup day can work just as
+well if your client prefers it.
+
+CLIENTS AND MEETING PLACES
+
+Choose Clients > Add client. Under Contact & visits, add up to 10 labeled
+phone numbers and 10 addresses per client. Make primary moves an entry
+to the top. To copy a number, select the phone in the directory. Search
+also finds alternate phone numbers, places and case numbers.
+
+The primary address determines the client's area and one-click bookings.
+For an office visit, click Choose time or place and select a meeting
+place. The saved Office from Daily mileage is available to every client.
+Use Look up offline or Place pin for each location. A missing pin can
+prevent a mileage estimate. Check the match before relying on it.
+
+A primary-address booking follows edits to the client's primary address.
+Other locations stay as booked. After correcting an alternate address or
+office pin, reselect the new location on any affected appointment. Changing
+one visit's meeting place keeps all other appointments in place. All visits
+for the same client count toward the same plan.
+
+MONTHLY CLIENT LISTS
+
+1. Open Clients > Caselist > Choose blank workbook. Select a trusted,
+   blank .xlsx file on this PC. Daymark reads the column headings and
+   suggests the layout. If you already linked the file, choose Review
+   layout to change your settings.
+
+2. For a recognized monthly form, check the suggested matches and choose
+   Save template. If you see Client list and need monthly information,
+   change List type to Monthly list. Match the name column and any other
+   fields to include. Uncheck a column to leave it alone. Review and save
+   older monthly links once before the first export after updating.
+
+   The suggested name cell includes Primary phone on the next line unless
+   the monthly form has a separate phone column. Remove that field with
+   the X beside it or choose All labeled phones. Appointment dates and
+   times shows each booking on a new line, for example 8/13 2:15 PM.
+   Choose Dates only to leave times out.
+
+   To put two details in any cell, choose Add field beside the heading,
+   pick another detail, then choose New line, Comma or Space. Empty
+   details are skipped. All of this works on your PC.
+
+3. To adjust the layout, open Client rows. Enter the first and last rows
+   for clients and optionally a second section for pending clients. Exclude
+   headings, dividers and totals. With one section, all selected clients go
+   into the same list. Your saved pending flags stay on file. Restore
+   defaults brings back the suggestions for the selected worksheet and
+   list type. Save template remembers your choices on this PC.
+
+4. Open the client’s Caselist fields to add monthly notes, extra dates or
+   a separate appointment. Daymark supplies the name, full primary address
+   and scheduled visits, including repeats, when those fields are selected.
+   A different meeting place leaves the residence unchanged. Extra dates
+   and the separate appointment note do not create calendar entries.
+
+5. Open Clients > Caselist > Choose clients. Select a month and the clients
+   to include. Preview selected rows to check the values and row numbers.
+   If the list is long, use Select by copy. Review and save each group under
+   a separate filename. Check dates, row heights and page breaks in Excel.
+
+Save Excel copy creates a new unencrypted workbook. The original stays
+unchanged. A copy can retain the original form’s branding, author and
+company information, and other sheets. Keep the workbook and copies private.
+
+Settings > Purge data > Caselist details clears monthly notes, caselist
+fields, pending status and the template link. Removing appointments alone
+keeps the monthly notes. The original workbook and exports stay on disk.
+
+OTHER EXCEL CASELISTS
+
+1. Choose Clients > Caselist > Choose blank workbook. Use a trusted, blank
+   .xlsx file up to 12 MB in a private local folder. Daymark reads its
+   headings locally. Keep the original in that location. If it moves or
+   changes, use Change template and review the columns again.
+2. Select the worksheet and heading row, then the first client row. Match
+   the columns to the data you want to share. Own caselist field creates
+   an entry box named after that heading. Use Text for IDs. Choose All
+   labeled phones or All labeled addresses to put several in one cell.
+   Office on client record uses an address labeled Office on that client.
+   Save template stores a protected link and the column choices.
+3. Open a client and choose Caselist fields. These fields are kept in
+   your encrypted planner and excluded from CSV and calendar files.
+   Unlink keeps the values. Settings > Purge data > Caselist details
+   clears the saved fields and template link.
+4. Choose Clients > Caselist > Choose clients. Turn off Calendar privacy
+   first if you need to export. Review who is selected. Use Edit fields
+   and Save & next to fill several clients in one session. Preview the
+   first selected row and choose Save Excel copy under a new filename.
+
+Excel copies are unencrypted. Keep them private and check every sheet
+before sharing. Existing workbook contents are carried over, including
+hidden worksheets. Use a blank without previous clients. Try one fictional
+client first. Check dates, headings, row limits and print layout in Excel.
+For long entries, check row heights and column widths before printing.
+Other forms need a heading row near the top and one consecutive row per
+client. Use separate copies for more than 500 clients or 30,000 cells.
+The writer protects existing data and formulas in mapped cells. It does
+not extend a form's formulas, print range or table layout. The template is
+an export destination. For importing or syncing clients, use a CSV.
+
+SET VISIT UNITS
+
+Open Settings > Hours & units. A fresh planner uses 15 minutes per unit
+and 4 units per appointment. This reserves one hour. To change these defaults,
+enter the minutes per unit, default units and travel buffer.
+
+- Enter Units per appointment on a client to override the company default.
+  Leave it blank to use the company default. For example, 6 units at
+  15 minutes each reserves 90 minutes. Suggested times use the full length.
+- Change Units this visit to make a single appointment longer or shorter.
+  This leaves the client's usual visit unchanged. Blocking time uses minutes.
+- Existing appointments keep their original times and unit lengths after
+  settings change.
+- A monthly unit goal is optional and starts blank. Enter a whole number
+  to track progress across all clients. The goal does not change visit plans.
+
+CALENDAR
+
+Open Calendar to see the month. Every scheduled visit and block has its own
+entry. Busy weeks can expand vertically. Choose Week or Day for more detail.
+Select a date to see its openings, a booking to edit it, or an open slot to
+choose a client. Arrows move through the selected period. Today returns to
+the current date. Openings in the heading use the default visit length.
+
+The monthly total counts scheduled appointments in the selected date's
+calendar month. Multiple visits on the same day count, including extra
+visits beyond the frequency plan. Cancellations, personal blocks and travel
+buffers are excluded. This is a planning total. It cannot verify attendance,
+completed work or billable units.
+
+CALENDAR PRIVACY
+
+Turn on Calendar privacy in Calendar, Export or Settings. The switch starts
+off and remembers your choice. Each saved client receives one random code,
+such as KMP-482. Use the search box in Clients or press Ctrl+F to look it
+up with or without the hyphen. Changing a name or moving an appointment
+keeps the code. A new client record gets a new code. Sample data is temporary.
+
+With privacy on, Calendar and the planner's day schedule show codes. Clients,
+call lists, maps and opened editors can still show personal information.
+Use the PIN lock before stepping away.
+
+Choose Export, select the date range and click Save calendar. Visits appear
+as Visit KMP-482 and blocked time as Busy. Uncheck Include blocked time to
+leave blocks out of the calendar. Schedule CSVs use the same codes and keep
+units. Neither file includes contacts, locations, notes or custom titles.
+Turn off Calendar privacy to export the full client list or personal details.
+
+Files are unencrypted. Anyone with a copy can see times and recognize repeat
+patterns. Use a private calendar, protect the exported files and keep the
+code list inside Daymark. Older exports and previously imported events do
+not change. Remove any previous named entries from your calendar separately
+if needed. Importing the same visits again can create duplicates.
+
+DAILY MILEAGE
+
+Without a map, enter actual miles and save. With a map, follow these steps.
+
+1. On a day with booked visits, choose Calendar > Mileage or Daily mileage
+   above the planner's day schedule. The date arrows and date picker let you
+   check a different day. All areas are included. Blocks add no stops.
+2. Choose Home, Office or Another address. Look up an address on this PC.
+   Confirm the match or use Place pin to select the entrance. Coordinates
+   work too. Use Another address for a location specific to that day.
+3. By default the trip ends at the last appointment. Choose Return to start
+   for a round trip, or choose a separate finish. Each visit, including a
+   repeat visit, appears in time order. Daymark uses the visit's meeting pin.
+   Consecutive stops with the same pin add zero miles.
+4. Save day keeps the plan and locations in the encrypted planner. The last
+   saved Home or Office start is selected on new days. Editing either saved
+   place affects every day using it. Sample data is temporary.
+5. Enter Manual miles to replace the estimate in Miles used. Entering zero
+   counts as an override. Save day keeps the estimate for comparison. To
+   remove the override, choose Use estimate and save again. Existing actual
+   entries from version 0.7.0 count as manual overrides automatically.
+
+For a manual entry, open Calendar > Mileage on any date. You can save miles
+without appointments or a starting location. Use one decimal place at most.
+The monthly log lists saved days. Miles used counts each day once, giving
+priority to manual miles. Estimates are used only if available and current.
+Choose Save log CSV for all values, visit counts and the source of each
+day's miles. Review the numbers before submitting a report.
+
+FILL AN EXCEL MILEAGE FORM
+
+1. Save your daily mileage. Open Calendar > Mileage > Monthly log. Choose
+   the month and click Fill Excel form. Select a trusted blank .xlsx file
+   on this PC (up to 12 MB). Keep the original in a private local folder.
+2. For a supported monthly trip report, Daymark selects the
+   matching month and uses the rate in the form. It starts with one row per
+   manual day. Select any estimated days you have verified. Missing miles
+   are skipped. Check which days you actually drove before submitting.
+3. Open a day to edit its From and To labels. Enter commute and allocated
+   miles only when appropriate. Use Odometer and program details to enter
+   actual readings or a program label. If the form has a preset commute,
+   review the deduction before replacing it. Enter the appropriate value
+   to keep it. Leaving the field blank clears it in the exported copy.
+4. Choose Split into another trip for separate legs. Enter actual distances,
+   then Use remaining to assign the balance to a trip. All trips for that
+   date must add up to the saved daily miles. Use the row count shown for the form.
+   Use Clear selection and select a subset of days for separate copies.
+5. Check the reimbursement preview, then click Save Excel copy. Choose an
+   unused filename. The template is never replaced. Changes on this screen
+   apply only to the copy. Open it to review all tabs, add your staff
+   details and complete the required approvals.
+
+Daymark uses generic location labels. Avoid entering identifying details.
+Exports are unencrypted. Existing information on every worksheet and anything
+you type into the export dialog will be in the copy. Keep the file private.
+
+For other simple Excel tables, verify the worksheet, columns and first and
+last rows. Use consecutive rows for a blank list. Use one row per calendar
+day when the first row is day 1. Leave the date column empty for preprinted
+dates. Check the preview. Daymark skips no occupied cell silently.
+
+FILL A COMPANY MILEAGE CSV
+
+1. Open Calendar > Mileage > Monthly log. Select the month and choose
+   Fill company CSV. Choose a blank, local UTF-8 CSV with a header row.
+2. Check the date and miles columns. Choose a format if the date cells are
+   blank. If the sheet has preprinted US or ISO dates, Daymark matches them.
+3. By default, the company copy includes only manually entered miles.
+   To include days with estimates only, check Include estimates. Verify
+   the dates, sources and total. Missing miles never turn into zero.
+4. Save a copy under a new filename. The original template stays intact.
+   Exported CSVs are unencrypted. Keep them private.
+
+The template needs separate labeled columns and one row per day. Use a
+comma or semicolon delimiter. Apart from dates, leave the data rows empty.
+The CSV option fills dates and miles. Use Fill Excel form for .xlsx files.
+Choosing a mileage sheet does not link it as the client list or retain it.
+
+The estimate follows connected streets on the active offline map. It allows
+a short straight connection of up to a quarter mile from a pin to a street.
+The map lacks driving restrictions such as one-way streets and prohibited
+turns. Your chosen route, parking and detours can change the distance. The
+total is rounded after adding the legs. Daymark does not track GPS location,
+provide navigation, reorder bookings or change the travel buffer.
+
+Incomplete means a missing pin or a road connection that the active map
+could not establish. Check client pins and map coverage. Distances marked
+direct are straight lines only. Daymark withholds the full estimate if a leg
+is missing. You can still enter actual miles.
+
+After changing a schedule or pin, open and save the day again to update its
+estimate. Recorded actual miles stay separate. Recheck estimates if you
+switch maps. Calendar privacy hides names and place addresses in the trip
+summary. Editing a place can reveal its address.
+
+Remove day clears one saved trip and its actual miles. Settings > Purge
+data > Mileage and saved places clears all mileage and saved locations.
+Clearing clients or all appointments also removes daily mileage records.
+Clearing past appointments removes past mileage records. Saved Home and
+Office places remain unless you select mileage or purge everything.
+
+PLAN REPEAT VISITS
+
+- Select Clients > Set frequency or open a client's details. Set Track from
+  to the first date you want to count. It defaults to the first of this
+  month. A plan belongs to one client record. Give different clients or
+  separately tracked addresses their own records and distinct Client IDs.
+- Once, twice or three times a month uses a calendar month. Every booking
+  counts by default, including two in the same week or on the same date.
+  If two of three visits are booked this week, one is still needed.
+- Require different weeks is optional for a two- or three-visit monthly
+  target. Only the first booking in each Monday-Sunday week counts within
+  that month. Extra appointments stay on the schedule.
+- Weekly supports 1 to 7 visits in each Monday-Sunday week. A week that
+  spans two months has one shared target visible in both views. Extra visits
+  in a full week do not fill a different week. A partial first week has the
+  usual target. Adjust Track from if you want to start next Monday.
+- As needed turns tracking off. Changing a plan recalculates the displayed
+  progress and leaves booked visits in place. Scheduled visits reserve
+  places in the plan. Only visits marked Seen earn the completion check.
+
+VISIT HISTORY AND FOLLOW-UP
+
+Open Preferences in Visit planner or Preferred times in Clients. Use
+history to learn a weekday or time, choose the same date and time each
+month, enter a preference or turn suggestions from history off. A date
+like the 31st uses the last day of a shorter month when possible. Seen
+visits carry more weight. Canceled visits and no-shows are excluded.
+Check the suggested date and time before confirming.
+
+Open a booking in Calendar, Day schedule or Visit history.
+
+- Mark seen on the day of the visit or afterward. Daymark asks whether
+  the next visit is booked. Check an existing booking, enter a time you
+  arranged, choose Book next now for a suggestion, or choose Later.
+  Undo seen corrects a mistake. Earlier versions' bookings stay scheduled
+  until you confirm attendance.
+- Reschedule keeps the old booking until Save new time succeeds.
+- Cancel visit or No-show frees up the time after you confirm. No-show
+  appears once the visit starts. The caselist keeps a note and the client
+  appears under Clients > Needs rebooking in the original month. Use Book
+  replacement to link a new visit even if you choose another month.
+  Release time only removes a mistaken booking without a new reminder.
+- History records moves and recorded cancellations from this version on.
+  Old deleted appointments cannot be restored by this update.
+
+FIND AN OPENING WHILE ON A CALL
+
+1. Set Working hours for each weekday. Split hours for a break, override
+   a date or mark a holiday off. Use Block time for other commitments.
+   A new list starts Monday to Friday, 9 AM to 5 PM, with 60-minute
+   appointments and 15 minutes between visits. Enter any commitments from
+   your other calendars here so Daymark knows those times are unavailable.
+
+2. Choose Compare groupings and review the suggestion. Or group by distance,
+   number of areas or visits per area. Check area membership after changing
+   groupings. Grouping uses straight-line distances. Driving time and live
+   traffic are not calculated. Allow time for detours.
+
+3. Choose an area and a proposed date. Its missing-visits link opens Clients
+   with a filter for that area. Or choose Clients > Missing visits and
+   select a month. Click a progress badge for booked and missing visits,
+   weeks that have passed and days that still have room. A past shortfall
+   remains visible. Daymark won't propose appointments in the past.
+
+4. Choose a suggested date and time to book immediately. Suggestions try to
+   spread visits over different days and weeks, prefer nearby bookings and
+   respect your availability, appointments, visit length and travel buffer.
+   Expand Other times or See openings for alternatives, including other
+   times on a booked day. Use Choose any time to enter a different slot.
+   If the plan is already full, the regular booking dialog can still add an
+   extra appointment. It warns you when that visit won't increase progress.
+
+5. Undo a recent booking or select an existing appointment to move or cancel
+   it. Check the day in Calendar. Changing hours does not move commitments.
+
+IMPORT OR LINK A CSV
+
+Make a copy of Visit-Template.csv. Save as UTF-8 CSV, at most 1,000 clients
+and 8 MB. Use one row per client. Address is required. Include a city,
+state and ZIP for better matches. Use a unique permanent Client ID for each
+row, for example DM-1001. Never reuse it for a different client.
+
+The optional plan columns are
+
+  Units             whole units per visit, blank for the company default
+  Frequency         once, twice, three, weekly or as needed
+  Track From        YYYY-MM-DD, for example 2027-01-01
+  Weekly Count      1 through 7 for a weekly plan
+  Different Weeks   yes or no for a two- or three-visit monthly plan
+
+For example, use three and no for three visits per month with repeat weeks
+allowed. For twice every week use weekly and a Weekly Count of 2.
+
+Use Link CSV to keep a spreadsheet connected. Review changes before applying.
+Save the spreadsheet back to the same path after editing. Daymark checks at
+startup and unlock. Use CSV source > Check now while working. It never writes
+back. A blank Units cell restores the default. Omit the Units column to
+keep existing local unit preferences. Other blank cells keep stored details.
+Use as needed to turn off a target. Missing rows keep their clients and appointments. Review any local
+conflicts. Verify the pin and appointment details after a move.
+
+For a one-time import use Add visits. You can paste one address per line or
+Name | Address | Phone. Add one client opens the individual client form.
+Optional CSV fields include Phone Label, Address Label, Phone 2, Phone 2
+Label, Location 2, Location 2 Label, Location 2 County, Location 2 Latitude
+and Location 2 Longitude. Continue numbering through 10. Address 2 means
+an apartment or suite on the primary address. Use Location 2 for a second
+place. Export clients makes a CSV with the columns used by your records.
+
+OFFLINE MAP
+
+Use Settings > Offline map, or choose the map button in Visit planner.
+There is no default location. Select a state, then choose a county.
+Choose Select multiple counties for a wider work area within that state.
+
+- Download map requests the full state extract from Geofabrik and builds
+  your selected area on this PC. State downloads can be several gigabytes.
+  Keep enough free disk space for the download and the finished map.
+  Large statewide maps may exceed memory or application limits.
+- Import state file uses a local .osm.pbf extract instead of downloading.
+- To change areas later, select an area marked (saved) and choose
+  Use saved map. Only one saved area is active at a time.
+- Choose Switch or update map when you want a newer copy. Daymark does
+  not fetch map data while you browse, search or schedule.
+- The coverage is a padded rectangle. Buildings or streets may be absent.
+  Test a familiar address before relying on an estimate. Drag to pan,
+  turn the wheel to zoom and choose a pin to inspect a visit.
+
+CHECK A LOCATION
+
+Go to Settings > Offline map to test an address without creating a client.
+Include the street number, city, state and ZIP. You can also paste a pair
+of coordinates. Address lookup uses the saved public map on this PC.
+
+Use Find locations on unassigned addresses. Daymark auto-places only a
+unique house-number match with verified locality information. Even a unique
+match may indicate the building center. If only a street or several results
+are found, edit the client and choose Look up offline. Choose a starting
+point. Drag the entrance under the crosshair and select Use position.
+Zoom in for public house numbers where available. Shift and the arrow
+keys move the map in small steps. The map must finish loading under the
+crosshair first.
+Save changes. You can also enter latitude and longitude or use Place pin.
+Places outside the mapped region can be grouped with coordinates. No online
+address service is used as a fallback.
+
+If Daymark finds a likely typo, select a Did you mean? suggestion to
+review the pin. Tick Also correct the address if the proposed spelling is
+right. Leave it unchecked to keep what you typed. Daymark leaves the house
+number alone. Review location lets you fix an item in an import preview.
+
+PASTE COORDINATES
+
+Select Paste coordinates by a client or mileage location. Paste latitude
+first, followed by a comma and longitude. Include both minus signs when
+applicable. Copy the pair, rather than a link to a website. Review the blue
+marker or the numbers. If needed, use Swap numbers. Choose Use coordinates,
+then save the client or confirm the mileage location. You can use a pair
+even without an offline map. Check it carefully if no preview is available.
+If you use an external website yourself, its privacy practices apply.
+
+IMPROVE ADDRESS SEARCH
+
+Open Settings > Offline map > Switch or update map. Select a saved map.
+Choose Improve address search, then pick the county. Click Download county
+file and confirm. Use map & close reloads the public data. For more than
+one county, select each one you need. Use Remove file to remove a county
+supplement. For offline import, choose Import local ZIP with the original
+2025 Census ADDRFEAT ZIP for the same county. Keep the filename unchanged.
+
+Include a five-digit ZIP when looking up a location. When a house number
+is absent, Daymark can estimate a point along the street from public
+address ranges. A range can contain numbers that do not exist. Check the
+entrance and confirm the pin yourself. No estimate is auto-placed.
+
+For improved building locations on an older map, choose Update map or
+Build from saved file in the map window. Rebuilding a map leaves existing
+client pins alone. To correct an old pin, edit the location, check the
+match and save. Review affected routes and mileage after a change.
+
+PROGRAM UPDATES
+
+In Settings, turn on Check for updates when Daymark opens. Leave Download
+and verify updates automatically checked to get the latest stable release
+after opening and unlocking the planner. Choose Check now to try it today.
+Checks start off by default. GitHub needs no account for public downloads.
+
+A verified update appears at the top of Daymark. Select Update & restart
+when ready. Daymark saves the planner and installs the update. Choose
+Later to keep working. Reopen Settings to install it during this session.
+Closing the program without installing discards the downloaded copy.
+Daymark can download it again the next time you open the planner.
+
+For manual updates, open Settings > Program updates, choose Check GitHub
+and select Download & verify. If online updates are unavailable, Open signed ZIP accepts a newer
+Daymark-X.Y.Z-Update-x64.zip from this edition's publisher.
+
+Only a newer update with a verified Daymark signature is accepted.
+For manual updates, choose Install & restart. The installer leaves a backup of the previous
+program files in Daymark-backup-... beside Daymark.exe. Keep this folder
+until you are satisfied the new version works. If a file replacement fails,
+the installer attempts to restore the previous files. After a power loss or
+an incomplete restore, close Daymark, preserve a copy of the local data,
+and restore the program files from that backup or a trusted Windows ZIP.
+
+Program updates keep the map, CSV template, working list and schedule.
+Checks and downloads use GitHub. GitHub can see your IP address. Daymark
+does not send clients, addresses, map selections or schedules to GitHub.
+The update signature is separate from a Windows publisher certificate.
+
+PRIVACY AND BACKUP
+
+The working list, schedules, visit targets, CSV comparison data and previous
+revision are encrypted using Windows Data Protection for the current Windows
+account. A 6-12 digit PIN adds a separate unlock requirement and protects
+both files. Without a PIN, someone using your signed-in Windows account can
+open the app. Keep the PIN safe. With a PIN, Ctrl+L, minimizing the app and
+inactivity lock the planner. Save edits before locking.
+
+The map database contains public features only. The planner renders streets
+and searches locally. The separate updater receives no client information,
+searches or map views. Geofabrik can see your IP and the selected state download
+request. If you download a county file, the Census Bureau can see the
+selected county and your IP address. The operating system and runtime have their own
+update and diagnostic behavior independent of Daymark.
+
+Encryption at rest does not protect an unlocked computer, the clipboard,
+the original CSV, reports or exported calendars. Local file checks reject
+network shares and common cloud placeholders, but cannot detect every sync
+tool. Store source files and backups in an access-controlled, encrypted local
+folder. Never use sensitive records until the setup meets your requirements.
+
+To back up, close Daymark and copy visits.dat and visits.dat.bak, if present,
+from %LOCALAPPDATA%\Daymark\Workspace to protected storage. The .bak is one previous
+revision. To restore with the app closed, preserve both current files first.
+Copy the chosen revision back as visits.dat and keep a matching backup if
+available. Use the original Windows profile on this PC and the PIN in effect
+when the copy was made. Copying the app folder alone does not move clients.
+
+REMOVE PRIVATE DATA
+
+Use Settings > Purge data. Select only the items you want to remove or
+choose Purge all data. Review the selection, type DELETE and enter your
+current PIN if set. Removal is permanent inside Daymark.
+
+Selected removal also replaces the automatic backup with the cleaned list.
+You can clear previous bookings, all bookings, blocked time, notes, phone
+numbers, caselist details, hours, the CSV link or all clients. Removing
+clients also removes their appointments and targets. Removing clients,
+notes or phone numbers disconnects the linked CSV and clears the stored
+comparison history. Reconnecting the spreadsheet can bring details back.
+
+Purge all data deletes the private planner, preferences, automatic backup
+and PIN. Daymark returns to an empty planner. This action
+does not wipe disk sectors. Public maps and their active selection, source
+spreadsheets, exports, clipboard contents and any separate backups remain.
+
+EXPORT
+
+Choose Export > Export clients for a CSV you can import back into Daymark.
+The list contains one row per client with IDs, addresses, contacts, notes,
+coordinates, repeat plans and preferred units. It excludes caselist fields.
+Use the same company unit
+settings on the receiving PC. Bookings, PIN, hours and blocked time are
+separate. This readable CSV is not an encrypted backup. Protect it and
+keep it separate from your live source spreadsheet.
+
+For schedule exports select a day, week, month, area or all dates. Calendar (.ics)
+and schedule CSV exports omit identifying details by default. Including
+private details creates a readable file. Import a calendar in the same time
+zone. Exports are snapshots. Importing twice may make duplicates. Save the
+schedule report separately from the linked client CSV.
+
+
+DAYMARK SOFTWARE LICENSE
+
+MIT License
+
+Copyright (c) 2026 Daymark contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

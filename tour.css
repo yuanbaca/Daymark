@@ -1,0 +1,110 @@
+/* Empty planner and the optional in-app walkthrough. */
+.setup-page{max-width:1100px;margin:12px auto 0}
+.setup-grid{display:grid;grid-template-columns:1fr 1.08fr;align-items:stretch}
+.setup-copy,.setup-map{padding:clamp(20px,2.4vw,36px);min-width:0}
+.setup-copy h2{font-size:23px}
+.setup-copy>p{margin:5px 0 19px;font-size:14px;max-width:46ch}
+.setup-map{background:var(--hover);border-left:1px solid var(--line);display:flex;flex-direction:column;gap:14px}
+.setup-preview{border:1px solid var(--line);border-radius:11px;overflow:hidden;flex:1;display:grid}
+.setup-preview .dm-map{min-height:180px;height:100%}
+.setup-map h3{margin-top:3px}
+.setup-item{display:flex;width:100%;text-align:left;gap:14px;padding:13px 10px 13px 0;border-radius:0;border-top:1px solid var(--line)}
+.setup-item small{display:block;font-weight:400;margin-top:3px}
+.setup-item b{font-size:15px}
+.setup-item:hover{background:var(--hover);color:var(--brand)}
+.setup-item>.ico{color:var(--muted)}
+.setup-icon{display:grid;place-items:center;background:var(--soft);border-radius:11px;color:var(--brand);height:40px;width:40px;flex:none}
+.setup-icon .ico{width:20px;height:20px}
+.setup-note{display:flex;align-items:center;justify-content:center;gap:6px;color:var(--muted);font-size:13px;margin:20px 0}
+.setup-page~.footer{max-width:1100px;margin:0 auto}
+.map-choice{flex-wrap:wrap}
+.map-choice h3{flex:1 1 12rem;overflow-wrap:anywhere}
+.map-check{display:flex;align-items:flex-end;flex-wrap:wrap;gap:10px}
+.map-check .field{flex:1 1 15rem}
+.map-check input{width:100%;min-width:0}
+#lookupHint{margin-top:-9px}
+#checkOutput{overflow-wrap:anywhere;scroll-margin-block:75px}
+#checkOutput:empty,#mapStatus:empty{display:none}
+.guide-welcome{width:min(510px,94vw);border-radius:20px}
+.guide-welcome .modalhead{padding:22px 24px 0;border-bottom:none}
+.guide-welcome #mt{font-size:23px}
+.guide-welcome .modalbody{padding:17px 24px 22px;gap:16px}
+.guide-welcome .modalfoot{flex-wrap:wrap;padding:16px 24px 20px}
+.guide-welcome .modalfoot button{min-height:40px;padding-inline:16px}
+.guide-welcome .modalfoot .solid .ico{order:1}
+.guide-art{border-radius:13px;background:var(--soft);color:var(--brand);overflow:hidden}
+.guide-art svg{width:100%;display:block}
+.guide-route{stroke-dasharray:440;animation:draw-route 1.4s ease both}
+.guide-pin{animation:mark-stop .38s cubic-bezier(.15,.83,.44,1.37) calc(var(--i)*.25s) both}
+@keyframes draw-route{from{stroke-dashoffset:440}to{stroke-dashoffset:0}}
+@keyframes mark-stop{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:scale(1)}}
+.guide-intro h3{font-size:19px;margin-bottom:5px}
+.guide-intro p{font-size:15px}
+.guide-safety{display:flex;align-items:flex-start;gap:10px;font-size:13px;color:var(--muted);line-height:1.55}
+.guide-safety .ico{color:var(--brand);margin-top:2px}
+.guide-complete{width:min(590px,94vw)}
+.guide-complete .sample-end{background:transparent;color:var(--brand);border-color:var(--active)}
+.guide-complete .sample-end:hover{background:var(--soft)}
+.sample-banner{display:flex;align-items:center;justify-content:space-between;gap:8px;position:sticky;top:0;padding:8px clamp(18px,3vw,58px);background:var(--soft);border-bottom:1px solid var(--active);color:var(--brand);z-index:8}
+.sample-dot{width:8px;height:8px;flex:none;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px var(--active)}
+.sample-banner strong{font-size:14px}
+.sample-banner strong+span{font-size:13px;color:var(--ink)}
+.sample-end{min-height:34px}
+.sample-end .ico{order:1}
+.practice .layout .agenda,.practice .layout .left{top:61px;max-height:calc(100vh - 71px)}
+.practice .sample-banner .link{color:var(--brand)}
+@media(max-width:1020px){
+  .sample-banner strong+span{display:none}
+  .sample-banner{padding-inline:17px}
+  .setup-page{margin-top:0}
+  .setup-grid{grid-template-columns:1.1fr 1fr}
+  .setup-copy,.setup-map{padding:18px}
+  .setup-item{gap:9px}
+  .setup-map .btn svg{display:none}
+  .setup-item small{font-size:12px}
+}
+@media(max-width:975px){.practice .layout .left{max-height:none}}
+
+/* The ring is transparent over the actual control. The coach shares the
+   active dialog's focus and never replaces or clones the target. */
+#tour-layer{position:fixed;inset:0;width:100%;max-width:none;height:100%;max-height:none;margin:0;padding:0;border:none;overflow:visible;background:transparent;color:var(--ink);pointer-events:none;z-index:9999}
+#tour-layer::backdrop{background:transparent;pointer-events:none}
+.coach-ring{position:absolute;border-radius:11px;border:2px solid var(--bright);box-shadow:0 0 0 2px var(--tone),0 0 0 200vmax rgb(7 22 31 / .48)}
+.coach-ring:after{content:'';position:absolute;inset:-3px;border-radius:inherit;border:3px solid var(--bright);animation:guide-pulse 1.9s ease-out infinite}
+@keyframes guide-pulse{0%,16%{opacity:.9}68%,100%{opacity:0;inset:-13px;border-radius:20px}}
+.guiding [data-tour-current]:focus{outline:none}
+.guiding [data-tour-current]:focus-visible{outline:2px solid var(--brand);outline-offset:0}
+.coach{pointer-events:auto;position:absolute;width:334px;max-width:calc(100vw - 28px);border:1px solid var(--line);border-radius:16px;background:var(--panel);box-shadow:0 18px 56px #05142338,0 3px 8px #0001;padding:13px 18px 16px;animation:coach-enter .2s ease-out}
+@keyframes coach-enter{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.coach:before{content:'';width:14px;height:14px;position:absolute;background:var(--panel);transform:rotate(45deg);border-radius:2px}
+.coach[data-side=right]:before{left:-7px;top:calc(var(--tip) - 7px)}
+.coach[data-side=left]:before{right:-7px;top:calc(var(--tip) - 7px)}
+.coach[data-side=above]:before{bottom:-7px;left:calc(var(--tip) - 7px)}
+.coach[data-side=below]:before{top:-7px;left:calc(var(--tip) - 7px)}
+.coach-head,.coach-count,.coach-controls{display:flex;align-items:center}
+.coach-head{justify-content:space-between}
+.coach-head .link{font-weight:500;color:var(--muted);font-size:12px;padding:4px;gap:4px}
+.coach-head .link .ico{width:14px;height:14px}
+.coach-count{gap:6px;font-size:12px;font-weight:660;color:var(--brand)}
+.coach-track{background:var(--active);height:4px;border-radius:5px;overflow:hidden;margin:7px 0 13px}
+.coach-track i{display:block;height:100%;background:var(--brand);transform-origin:left center;animation:guide-forward .32s ease-out both}
+@keyframes guide-forward{from{transform:scaleX(var(--before))}to{transform:scaleX(var(--now))}}
+.coach h3{font-size:18px;font-weight:660;letter-spacing:-.025em;line-height:1.23;margin:0 0 6px}
+.coach p{font-size:14px;line-height:1.48}
+.coach-controls{gap:7px;margin-top:15px}
+.coach-controls .link{font-size:12.5px;padding:6px 3px;gap:1px}
+.coach-controls .solid{min-height:34px;padding:7px 11px;gap:4px}
+.coach-controls .solid svg{order:1}
+.coach-controls .ico{width:15px;height:15px}
+@media(max-height:620px){
+  .coach{padding:10px 15px 12px;width:320px}
+  .coach p{font-size:13px}
+  .coach-track{margin:5px 0 9px}
+  .coach-controls{margin-top:9px}
+}
+@media(prefers-reduced-motion:reduce){
+  .guide-route,.guide-pin,.coach-ring:after,.coach,.coach-track i{animation:none}
+  .coach-ring:after{display:none}
+  .coach-track i{transform:scaleX(var(--now))}
+}
+

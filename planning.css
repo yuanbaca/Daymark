@@ -1,0 +1,17 @@
+.planning-bar{display:flex;align-items:center;gap:14px 24px;flex-wrap:wrap;padding:12px 18px;margin:0 0 16px}
+.planning-period{display:flex;align-items:center;gap:10px;max-width:100%}
+.planning-period .row{gap:3px}
+.planning-period input,.planning-period select{font:inherit;font-weight:600;color:var(--ink);background:var(--white);border:1px solid var(--line);padding:6px 9px;border-radius:8px;min-height:36px;min-width:0}
+.planning-period select{min-width:153px}
+.plan-explain{display:flex;flex-wrap:wrap;align-items:center;gap:2px 10px;flex:1 0 190px}
+.planning-bar .link{flex:none}
+.planning-bar .hint{line-height:1.4}
+.person .status.seen{background:var(--pale);color:var(--brand)}
+.person .status.rebook{color:var(--red);white-space:normal;text-align:right}
+.person .appt{max-width:44%;align-items:flex-end}
+.person .appt .minilink{text-align:right;white-space:normal}
+.person .appt .minilink[data-act=visitPreferences]{font-weight:400}
+.suggest-area .scope-note{color:var(--brand);display:block;font-weight:600;line-height:1.45;padding:3px 0}
+@media(max-width:1210px){.planning-bar{padding:9px 12px;gap:7px 15px}.planning-period{gap:5px}.planning-period input,.planning-period select{padding:5px}.calls .tabs.filter{gap:10px;flex-wrap:wrap}}
+@media(max-width:850px){.plan-explain{order:2;flex-basis:100%}.planning-bar{justify-content:space-between}}
+@media(max-width:480px){.planning-period{justify-content:space-between;flex:1 0 100%}.person{flex-wrap:wrap}.person>.grow{min-width:110px}}

@@ -1,0 +1,15 @@
+.visit-actions {
+  background:var(--soft);
+  color:var(--brand);
+  border-radius:12px;
+  padding:12px 14px;
+  font-size:14px;
+}
+.visit-actions.between,.visit-actions .between {flex-wrap:wrap}
+.visit-actions .flow {gap:7px}
+.visit-actions .link {align-self:flex-start}
+.visit-actions [data-act=cancelVisit] {color:var(--red)}
+.visit-actions p {color:var(--ink)}
+.visit-follow-up button {width:100%;justify-content:center}
+#modal #availability {scroll-margin-top:78px}
+#modal #availability:focus-visible {outline:2px solid var(--brand);outline-offset:5px}
